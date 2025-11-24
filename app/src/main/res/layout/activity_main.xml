@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp">
+
+    <Button
+        android:id="@+id/btnWebsite"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Open Ganpat University" />
+
+    <Button
+        android:id="@+id/btnAnimation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/btnWebsite"
+        android:layout_marginTop="20dp"
+        android:text="Frame Animation" />
+
+    <Button
+        android:id="@+id/btnSnake"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/btnAnimation"
+        android:layout_marginTop="20dp"
+        android:text="Snake Text" />
+
+    <ImageView
+        android:id="@+id/imgAnim"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/btnSnake"
+        android:layout_marginTop="30dp" />
+
+    <TextView
+        android:id="@+id/txtSnake"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginTop="20dp"
+        android:layout_centerHorizontal="true"
+        android:visibility="invisible"
+        android:text="Hello How Are You" />
+
+</RelativeLayout>
